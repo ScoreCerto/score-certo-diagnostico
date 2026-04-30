@@ -13,87 +13,114 @@ function getEmailContent(diag, nome, score) {
   
   if (scoreNum <= 49) {
     subject = `🔴 ${nome}, o seu diagnóstico de previsibilidade chegou!`;
-    body = `Olá ${nome},
-            
-            Obrigado por ter dedicado alguns minutos para responder o diagnóstico da Score Certo.
-            
-            Seu resultado chegou.
-            
-            Score ${score}/100, ZONA EM RISCO.
-            
-            Isso não significa que algo esteja errado na sua operação, significa que, neste momento, a sua empresa está tomando decisões sobre a base de clientes sem ter as informações necessárias para agir antes dos problemas, e não depois.
-            
-            E o que as suas respostas mostram é específico:
-              - Há clientes na sua base que já decidiram sair, eles ainda não disseram.
-              - Esse intervalo entre a decisão e o cancelamento dura em média 60 a 90 dias.
-              - Sem um sistema de leitura da base, essa janela passa sem ação.
-            
-            A pergunta que fica. Quanto da sua receita atual está nessa janela agora?
-            
-            Se fizer sentido conversar, queremos entender melhor a sua operação, não para vender… para mostrar o que é possível enxergar com os dados que você já tem.
-            
-            Responda este email ou agenda direto pelo site, www.scorecerto.com.br.
-            
-            <strong>Aqui está o resultado completo do seu diagnóstico.</strong>
-            (incluir imagem)
-            
-            Até breve`;
+    body = `<p>Olá ${nome},</p>
+<p>Obrigado por ter dedicado alguns minutos para responder o diagnóstico da Score Certo.</p>
+<p>Seu resultado chegou.</p>
+<p>Score <strong>${score}/100</strong>, <span style="color:#dc2626;">ZONA EM RISCO.</span></p>
+<p>Isso não significa que algo esteja errado na sua operação, significa que, neste momento, a sua empresa está tomando decisões sobre a base de clientes sem ter as informações necessárias para agir antes dos problemas, e não depois.</p>
+<p>E o que as suas respostas mostram é específico:</p>
+<ul>
+  <li>Há clientes na sua base que já decidiram sair, eles ainda não disseram.</li>
+  <li>Esse intervalo entre a decisão e o cancelamento dura em média 60 a 90 dias.</li>
+  <li>Sem um sistema de leitura da base, essa janela passa sem ação.</li>
+</ul>
+<p>A pergunta que fica. Quanto da sua receita atual está nessa janela agora?</p>
+<p>Se fizer sentido conversar, queremos entender melhor a sua operação, não para vender… para mostrar o que é possível enxergar com os dados que você já tem.</p>
+<p>Responda este email ou agenda direto pelo site, <a href="https://www.scorecerto.com.br">www.scorecerto.com.br</a>.</p>
+<p><strong>Aqui está o resultado completo do seu diagnóstico.</strong></p>
+<div style="max-width:70%;">
+<div style="border:1px solid #fecaca;background:#fee2e2;padding:20px;border-radius:16px;margin:20px 0;">
+  <div style="font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#dc2626;margin-bottom:10px;">Diagnóstico · Operação Exposta</div>
+  <div style="display:flex;align-items:center;gap:14px;margin-bottom:20px;">
+    <div style="width:72px;height:72px;border-radius:50%;background:rgba(220,38,38,.1);border:3px solid #dc2626;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+      <span style="font-size:28px;font-weight:700;color:#dc2626;">${score}</span>
+      <span style="font-size:9px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:#7a8c7c;">/ 100</span>
+    </div>
+    <div style="font-size:22px;font-weight:600;line-height:1.2;color:#7f1d1d;">Sua base tem riscos que você ainda não consegue enxergar.</div>
+  </div>
+  <div style="font-size:14px;font-weight:300;color:#3a4a3c;line-height:1.8;">
+    <p>Com base nas suas respostas, sua operação está tomando decisões sobre clientes sem as informações que precisaria para agir antes do problema. Isso não é falta de esforço é ausência de um sistema de leitura da base.</p>
+    <p>O que poucas pessoas sabem: entre a decisão de cancelar e o cancelamento em si existe uma janela. Ela dura em média 60 a 90 dias. Empresas que conseguem agir nessa janela não têm times maiores, têm um método para enxergar o que a maioria não vê. Comportamento de uso, frequência de contato, padrão financeiro. Sinais que já existem nos seus dados hoje.</p>
+    <p>Existe uma forma de transformar esses sinais em um número, um score que indica, cliente a cliente, quem precisa de atenção agora. Não amanhã. Agora.</p>
+    <p><strong>Esse número muda a conversa dentro da empresa. E muda o resultado no fim do mês.</strong></p>
+  </div>
+  <div style="font-size:15px;font-style:italic;font-weight:400;color:#0c120d;line-height:1.65;padding:16px 18px;border-radius:8px;background:rgba(255,255,255,.6);border-left:3px solid #dc2626;margin-top:16px;">A pergunta que fica: quanto da sua receita atual está nessa janela de risco e você ainda não sabe?</div>
+</div>
+</div>
+<p>Até breve</p>`;
   } else if (scoreNum <= 69) {
     subject = `🟡 ${nome}, o seu diagnóstico mostra uma oportunidade clara.`;
-    body = `Olá ${nome},
-    
-            Recebemos o seu diagnóstico e quisemos responder pessoalmente.
-            
-            Seu resultado.
-            
-            Score ${score}/100, ZONA DE ATENÇÃO.
-            
-            O que isso diz sobre sua operação, você já tem CS, tem processo, tem consciência de que reter clientes importa, isso não é pouco, pois a maioria das empresas não chega até aqui.
-            
-            Mas ainda há uma lacuna entre o que seu time faz e o que ele poderia fazer com dados estruturados, essa lacuna tem um custo invisível:
-            
-              - O CSM que passa a tarde num cliente que não precisava de atenção.
-              - O upsell que não aconteceu porque ninguém sabia que aquele cliente estava pronto.
-              - O churn que veio de uma conta que "parecia ok".
-              
-            A boa notícia, você está a um sistema de distância de transformar seu CS em motor de receita.
-            
-            Se seu time soubesse exatamente em quem focar hoje, o que mudaria nos seus resultados do mês?
-            
-            Queremos entender melhor sua operação, agenda 30 minutos conosco, www.scorecerto.com.br
-            
-            <strong>Aqui está o resultado completo do seu diagnóstico.</strong>
-            (incluir imagem)
-            
-            Até breve`;
+    body = `<p>Olá ${nome},</p>
+<p>Recebemos o seu diagnóstico e quisemos responder pessoalmente.</p>
+<p>Seu resultado.</p>
+<p>Score <strong>${score}/100</strong>, <span style="color:#d97706;">ZONA DE ATENÇÃO.</span></p>
+<p>O que isso diz sobre sua operação, você já tem CS, tem processo, tem consciência de que reter clientes importa, isso não é pouco, pois a maioria das empresas não chega até aqui.</p>
+<p>Mas ainda há uma lacuna entre o que seu time faz e o que ele poderia fazer com dados estruturados, essa lacuna tem um custo invisível:</p>
+<ul>
+  <li>O CSM que passa a tarde num cliente que não precisava de atenção.</li>
+  <li>O upsell que não aconteceu porque ninguém sabia que aquele cliente estava pronto.</li>
+  <li>O churn que veio de uma conta que "parecia ok".</li>
+</ul>
+<p><strong>Você está a um sistema de distância de transformar seu CS em motor de receita.</strong></p>
+<p>Se seu time soubesse exatamente em quem focar hoje, o que mudaria nos seus resultados do mês?</p>
+<p>Queremos entender melhor sua operação, agenda 30 minutos conosco, <a href="https://www.scorecerto.com.br">www.scorecerto.com.br</a></p>
+<p><strong>Aqui está o resultado completo do seu diagnóstico.</strong></p>
+<div style="max-width:70%;">
+<div style="border:1px solid rgba(217,119,6,.2);background:#fef3c7;padding:20px;border-radius:16px;margin:20px 0;">
+  <div style="font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#d97706;margin-bottom:10px;">Diagnóstico · Base em Construção</div>
+  <div style="display:flex;align-items:center;gap:14px;margin-bottom:20px;">
+    <div style="width:72px;height:72px;border-radius:50%;background:rgba(217,119,6,.1);border:3px solid #d97706;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+      <span style="font-size:28px;font-weight:700;color:#d97706;">${score}</span>
+      <span style="font-size:9px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:#7a8c7c;">/ 100</span>
+    </div>
+    <div style="font-size:22px;font-weight:600;line-height:1.2;color:#78350f;">Você tem o time. O que falta é o sistema.</div>
+  </div>
+  <div style="font-size:14px;font-weight:300;color:#3a4a3c;line-height:1.8;">
+    <p>Sua operação já faz CS. Há processo, há esforço, há consciência de que reter clientes importa. Mas as decisões sobre quem priorizar, quando agir e onde está o maior risco ainda dependem de percepção não de dados estruturados.</p>
+    <p>O custo invisível: o CSM que passa a tarde num cliente que não precisava de atenção enquanto outro, que estava sinalizando saída há semanas, não foi contactado. O upsell que não aconteceu porque o timing certo passou sem que ninguém notasse.</p>
+    <p><strong>Você está a um sistema de distância de transformar CS em motor de receita.</strong></p>
+  </div>
+  <div style="font-size:15px;font-style:italic;font-weight:400;color:#0c120d;line-height:1.65;padding:16px 18px;border-radius:8px;background:rgba(255,255,255,.6);border-left:3px solid #d97706;margin-top:16px;">A pergunta que fica: se seu time soubesse exatamente em quem focar hoje, o que mudaria nos seus resultados deste mês?</div>
+</div>
+</div>
+<p>Até breve</p>`;
   } else {
     subject = `🟢 ${nome}, o seu resultado mostra maturidade e uma pergunta importante`;
-    body = `Olá ${nome},
-            
-            O seu diagnóstico chegou e nos surpreendeu positivamente.
-            
-            Seu resultado.
-            
-            Score ${score}/100, ZONA SAUDÁVEL.
-            
-            Sua operação tem algo que a maioria das empresas não tem, estrutura, processo, visibilidade razoável, time de CS com consciência estratégica, isso é raro e tem valor real.
-            
-            Mas empresas neste nível geralmente descobrem que o próximo salto não vem de reter mais, vem de expandir melhor.
-            
-            Seus clientes mais saudáveis são seus melhores leads:
-            
-              - Já confiam em você.
-              - Já integraram o que você entrega.
-              - Já viram o resultado, e estão prontos para o próximo passo, mas provavelmente ninguém identificou o timing certo.
-            
-            A pergunta que fica, quanto da sua receita de expansão ainda está invisível na base que você já tem?
-            
-            Tenho algumas hipóteses sobre onde está esse potencial no seu segmento, queremos compartilhar em uma conversa de 30 minutos.
-            
-            <strong>Aqui está o resultado completo do seu diagnóstico.</strong>
-            (incluir imagem)
-            
-            Até breve`;
+    body = `<p>Olá ${nome},</p>
+<p>O seu diagnóstico chegou e nos surpreendeu positivamente.</p>
+<p>Seu resultado.</p>
+<p>Score <strong>${score}/100</strong>, <span style="color:#0d6b4f;">ZONA SAUDÁVEL.</span></p>
+<p>Sua operação tem algo que a maioria das empresas não tem, estrutura, processo, visibilidade razoável, time de CS com consciência estratégica, isso é raro e tem valor real.</p>
+<p>Mas empresas neste nível geralmente descobrem que o próximo salto não vem de reter mais, vem de expandir melhor.</p>
+<p>Seus clientes mais saudáveis são seus melhores leads:</p>
+<ul>
+  <li>Já confiam em você.</li>
+  <li>Já integraram o que você entrega.</li>
+  <li>Já viram o resultado, e estão prontos para o próximo passo, mas provavelmente ninguém identificou o timing certo.</li>
+</ul>
+<p><strong>Empresas que chegam aqui e param de evoluir o sistema deixam a maior parte da receita da base intocada.</strong></p>
+<p>A pergunta que fica, quanto da sua receita de expansão ainda está invisível mesmo com o time que você já tem?</p>
+<p>Tenho algumas hipóteses sobre onde está esse potencial no seu segmento, queremos compartilhar em uma conversa de 30 minutos.</p>
+<p><strong>Aqui está o resultado completo do seu diagnóstico.</strong></p>
+<div style="max-width:70%;">
+<div style="border:1px solid #b8dece;background:#e6f5ee;padding:20px;border-radius:16px;margin:20px 0;">
+  <div style="font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#0d6b4f;margin-bottom:10px;">Diagnóstico · Potencial de Escala</div>
+  <div style="display:flex;align-items:center;gap:14px;margin-bottom:20px;">
+    <div style="width:72px;height:72px;border-radius:50%;background:rgba(29,158,117,.1);border:3px solid #1d9e75;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+      <span style="font-size:28px;font-weight:700;color:#0d6b4f;">${score}</span>
+      <span style="font-size:9px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:#7a8c7c;">/ 100</span>
+    </div>
+    <div style="font-size:22px;font-weight:600;line-height:1.2;color:#0d6b4f;">Você retém bem. Mas está capturando toda a expansão possível?</div>
+  </div>
+  <div style="font-size:14px;font-weight:300;color:#3a4a3c;line-height:1.8;">
+    <p>Sua operação tem algo que a maioria das empresas não tem: estrutura. Processo de CS, visibilidade razoável, alguma medição. Isso é mais raro do que parece e tem valor real.</p>
+    <p>Mas empresas com esse nível de maturidade geralmente descobrem que o próximo salto não vem de reter mais vem de expandir com precisão. Seus clientes mais saudáveis são os leads mais qualificados que existem. Já confiam em você. Já integraram o que você entrega. Já viram resultado.</p>
+    <p><strong>Empresas que chegam aqui e param de evoluir o sistema deixam a maior parte da receita da base intocada.</strong></p>
+  </div>
+  <div style="font-size:15px;font-style:italic;font-weight:400;color:#0c120d;line-height:1.65;padding:16px 18px;border-radius:8px;background:rgba(255,255,255,.6);border-left:3px solid #1d9e75;margin-top:16px;">A pergunta que fica: quanto da sua receita de expansão ainda está invisível mesmo com o time que você já tem?</div>
+</div>
+</div>
+<p>Até breve</p>`;
   }
   
   return { subject, body };
@@ -250,10 +277,10 @@ function submitCta(type) {
     cta_clicado: 'sim',
     data: new Date().toLocaleString('pt-BR'),
   };
-  console.log('teamData:', teamData);
   sendToFormspree(teamData, FORMSPREE_URL_TEAM);
 
   // 2. Enviar email padronizado para o usuário (EmailJS - apenas usuário)
+  // Envia HTML diretamente (template do EmailJS deve usar {{{email_body}}})
   const templateParams = {
     email: email,          
     nome: nome,
@@ -261,13 +288,11 @@ function submitCta(type) {
     diagnostico: diag,
     score: scoreVal,
     subject: emailContent.subject,
-    email_body: emailContent.body,
+    email_body: emailContent.body,  // HTML
   };
-  console.log('templateParams (EmailJS):', templateParams);
 
   emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
     .then((response) => {
-      console.log('Email enviado ao usuário!', response.status, response.text);
       msg.style.display = 'block';
       // On success: set flag and update button text
       emailSent = true;
@@ -275,7 +300,6 @@ function submitCta(type) {
         btn.textContent = 'Emails enviados ✓';
       });
     }, (err) => {
-      console.log('Erro ao enviar email:', err);
       msg.style.display = 'block';
       // On error: re-enable buttons to allow retry
       buttons.forEach(btn => {
@@ -285,7 +309,7 @@ function submitCta(type) {
         btn.textContent = btn.dataset.originalText || 'Quero mapear o que ainda não estou capturando →';
       });
     });
-
+ 
 }
 
 function validateStep0() {
